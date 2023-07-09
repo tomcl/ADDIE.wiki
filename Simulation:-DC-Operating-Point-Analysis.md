@@ -121,4 +121,4 @@ We can derive a pseudo-random initial solution $𝑿^0$ by solving the circuit w
 
 ![MNAMatrix](https://github.com/apantelopoulos/ADDIE/assets/59971511/df1b99bc-ec6d-49ef-8bf4-1ebaba322545)
 
-By solving the above system we obtain $𝑿^1 = [0.8, 0.146, -31μ]$. We see that $V_1$ remained to $0.8$ as expected, but, $V_2$ began to converge to each true value, giving an updated solution of $0.146$. Now, we will use this updated value of $V_d = 0.8 - 0.146 = 0.654V$ in the calculation of $G_{eq}$ and $I_{eq}$ for the next iteration. This process is repeated until the solution converges, which in this case happens after 10 iterations, to give $𝑿^10 = [0.8, 0.383, -72μ]$
+By solving the above system we obtain $𝑿^1 = [0.8, 0.146, -31μ]$. We see that $V_1$ remained to $0.8$ as expected, but, $V_2$ began to converge to each true value, giving an updated solution of $0.146$. Now, we will use this updated value of $V_d = 0.8 - 0.146 = 0.654V$ in the calculation of $G_{eq}$ and $I_{eq}$ for the next iteration. This process is repeated until the solution converges, which in this case happens after 10 iterations, to give $𝑿^{10} = [0.8, 0.383, -72μ]$
