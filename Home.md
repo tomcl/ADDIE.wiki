@@ -6,12 +6,13 @@ IMPORTANT WARNING - the libraries used here are Node / electron libraries, not .
 
 Here is the source documentation on technology stack used, and the code structure. All of these documents are comprehensive introductory references. However, you don't need all of this (or even any of it) to make changes to the code base.
 
-[F# docs](https://github.com/tomcl/issie/wiki/fsharp.org) for F#
-[FABLE docs](https://github.com/tomcl/issie/wiki/fable.io) for the (few) differences between FABLE F# and .NET F#, and for details of how FABLE F# interoperates with Javascript.
-[Elmish docs](https://elmish.github.io/elmish/) for an introduction to Elmish Model-View -Update (MVU) web pages.
-[Electron docs](https://github.com/tomcl/issie/wiki/electronjs.org) For electron API documentation - e.g. all the native dialog and file i/o commands via Node.
-[Fable Electron](https://github.com/fable-compiler/fable-electron) contains the API bindings for Electron that provide an F# typed interface to Electron and Node APIs (much much easier than using dynamic Javascript - though this is also possible if needed).
-[Archontis's dissertation for a detailed introduction to Addie code](https://github.com/tomcl/issie/blob/master/docsrc/files/archontis-report.pdf)
+* [F# docs](https://github.com/tomcl/issie/wiki/fsharp.org) for F#
+* [FABLE docs](https://github.com/tomcl/issie/wiki/fable.io) for the (few) differences between FABLE F# and .NET F#, and for details of how FABLE F# interoperates with Javascript.
+* [Elmish docs](https://elmish.github.io/elmish/) for an introduction to Elmish Model-View -Update (MVU) web pages.
+* [Electron docs](https://github.com/tomcl/issie/wiki/electronjs.org) For electron API documentation - e.g. all the native dialog and file i/o commands via Node.
+* [Fable Electron](https://github.com/fable-compiler/fable-electron) contains the API bindings for Electron that provide an F# typed interface to Electron and Node APIs (much much easier than using dynamic Javascript - though this is also possible if needed).
+* [Archontis Pantelopoulos's dissertation for a detailed introduction to Addie operation and code](https://github.com/tomcl/ADDIE/blob/master/docsrc/1760342_Rpt_An%20analog%20simulation%20and%20visualisation%20tool%20for%20University%20teaching.pdf)
+
 Pages on this Wiki document various detailed information that developers might need to make sense of some of the finer issues in the code base. Most of this is also available in the above extensive introductory documentation.
 
 [ Add a custom footer](https://github.com/tomcl/issie/wiki/_new?wiki%5Bname%5D=_Footer)
