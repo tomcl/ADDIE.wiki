@@ -1,11 +1,11 @@
-The Addie application comprises F# modules under [./src/renderer](https://github.com/tomcl/issie/tree/master/src/Renderer) which make the Electron renderer process. The Electron main process [./src/main/](https://github.com/tomcl/issie/blob/master/src/Main/Main.fs) is very rarely changed and performs startup and some low-level machine I/O functions.
+The Addie application comprises F# modules under [./src/renderer](https://github.com/tomcl/addie/tree/master/src/Renderer) which make the Electron renderer process. The Electron main process [./src/main/](https://github.com/tomcl/addie/blob/master/src/Main/Main.fs) is very rarely changed and performs startup and some low-level machine I/O functions.
 
 Addie is an **Elmish** MVU (Model-View-Update) application. 
 
 * For an introduction to Elmish see [The Elmish Book](https://zaid-ajaj.github.io/the-elmish-book/#/). 
 * For a rough overview of the Addie Elmish model record see [The Issie Elmish Structure](https://github.com/tomcl/issie/wiki/1---Introduction-to-Issie-Elmish-Structure) page. Addie is simpler than Issie and this page should be updated with an Addie-specific guide.
 
-The sections below describe all of the Issie renderer modules by source directory. Source directories correspond to logically related modules.
+The sections below describe all of the Addie renderer modules by source directory. Source directories correspond to logically related modules.
 
 ## Naming Conventions
 
@@ -32,7 +32,6 @@ An F# submodule `Constants` may be inserted at the start of any of these modules
 ./src/Common| Helpers| Misc helper functions|
 ./src/Common| Optics | [standard functions](https://github.com/tomcl/issie/wiki/Optics:-Lenses-and-prisms) for FP read and write of structures|
 ./src/Common| TimeHelpers| Functions to instrument how long things take |
-./src/Common| WidthInferror| Issie bus width inference algorithm (applies to a whole design sheet)|
 ./src/Interface | FilesIO | Low-level IO functions|
 ./src/Interface |JSHelpers| Low-level javascript helpers (not serialise/deserialise) |
 ./src/Interface| Version| Version number!|
