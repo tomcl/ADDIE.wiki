@@ -9,7 +9,9 @@ Text
 Text
 
 ### (I) Finding the Thevenin Resistance
-Text
+According to the Th´evenin Theorem: Any two-terminal network consisting of resistors, fixed voltage/current sources and linear dependent sources is externally equivalent to a circuit consisting of a
+resistor in series with a fixed voltage source. The aim for the purposes of time simulation is to find
+the Th´evenin resistance (R_th) seen by the capacitor or the inductor.
 
 ### (II) Finding the Steady-State
 Text
