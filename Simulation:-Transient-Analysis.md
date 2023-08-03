@@ -22,7 +22,7 @@ When we simulate first-order components, we require a distinct algorithm which d
 
  – Steady-state: same frequency as the input; new amplitude and phase offset are determined
 using frequency response
- – Transient is always of the form $\(e^{-\frac{t}{\tau}}\).
+ – Transient is always of the form $\(e^{-\frac{t}{\tau}}\)$.
 
 
 
