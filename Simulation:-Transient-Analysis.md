@@ -20,10 +20,10 @@ When we simulate first-order components, we require a distinct algorithm which d
 
 • Output is always steady-state + transient, where:
 
- – Steady-state: same frequency as the input; new amplitude and phase offset are determined
-using frequency response
- – Transient is always of the form $\(e^{-\frac{t}{\tau}}\)$.
+    – Steady-state: same frequency as the input; new amplitude and phase offset are determined using frequency response
+    – Transient is always of the form A$\(e^{-\frac{t}{\tau}}\)$.
 
+• $\tau$ is equal to $R_{th}$ ∗ C or $\frac{L}{R_{th}}$ where $R_{th}$ is the Thevenin resistance seen by C or L
 
 
 ### (I) Finding the Thevenin Resistance
